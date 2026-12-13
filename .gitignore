@@ -1,0 +1,14 @@
+# Save this file in the repo as ".gitignore" (GitHub: Add file > Create new file, name it .gitignore).
+# Nothing here ignores *.pdf: the slides PDF must be tracked.
+.DS_Store
+Thumbs.db
+desktop.ini
+*.aux
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
